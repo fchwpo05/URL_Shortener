@@ -18,7 +18,7 @@ app = FastAPI(title="URL_Shortener", lifespan=lifespan)
 app.include_router(urls.router)
 
 
-
+# To run app go one directory up using cd .. and then run using ->  python -m uvicorn "URL_Shortener.main:app" --reload
 
 
 
